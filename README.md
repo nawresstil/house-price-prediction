@@ -65,6 +65,14 @@ Performance was evaluated using Mean Absolute Error (MAE). Lower values indicate
 
 The best result was achieved using a Random Forest model with 500 trees and a preprocessing pipeline.
 
+## Model Performance Visualization
+
+The following chart compares the validation performance of the different models tested during this project.
+
+![Model Comparison](results/model_comparison.png)
+
+The full Random Forest model with 500 trees achieved the lowest validation MAE of **$16,781.43**.
+
 ## Final Model
 
 The final model uses:
